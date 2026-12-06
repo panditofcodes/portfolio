@@ -1,70 +1,119 @@
-# Getting Started with Create React App
+# P / WORKSPACE — Professional Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive, dark SaaS-style personal portfolio built with Next.js, TypeScript, CSS and Lucide icons. It uses an ERP-inspired workspace layout, a collapsible desktop sidebar, mobile navigation, searchable case studies and a light/dark theme switch.
 
-## Available Scripts
+**Developer identity:** PANDITOFCODES  
+**Portfolio identity:** P / WORKSPACE
 
-In the project directory, you can run:
+## Content and confidentiality
 
-### `npm start`
+The professional case studies are based only on the supplied three-year ERPNext implementation and application-development work summary. Client and organization names have been intentionally excluded. The portfolio describes the business problems, implementation areas and technical contributions without identifying customers.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The project register contains 12 anonymized case studies:
+- ERPNext implementation across HRMS, CRM, Selling, Accounting, Projects and Assets
+- Attendance rules, attendance-weighted payroll and biometric consolidation
+- Product-based sales document series, department authorization and Lead-to-Customer conversion
+- Project access controls and asset depreciation customization
+- Document-based stock transfers, warehouse responsibility and Material Request approvals
+- Post-Sale Discount Management and Promotional Discount Calculator
+- Centralized attendance-to-payroll utility and Earned Leave validity
+- ERPNext–Tally connector
+- E-Invoice and E-Way Bill integration
+- Digital PDF signing with API, FTP and desktop token workflows
+- Reusable centralized ERPNext core application architecture
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+No client names, unsupported employment dates, fabricated performance metrics or unverified deployment claims are included. The public profile does not include postgraduate MCA information.
 
-### `npm test`
+## Requirements
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js 20.9+
+- npm
 
-### `npm run build`
+## Run locally
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm install
+npm run dev
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Open `http://localhost:3000`.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Production build
 
-### `npm run eject`
+```bash
+npm run build
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Portfolio sections
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Professional overview and profile
+- Education and working principles
+- ERP, software engineering and automation capabilities
+- Professional journey
+- Searchable, filterable case studies with detailed dialogs
+- Technology stack
+- Contact section
+- Downloadable professional resume PDF
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Before publishing
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. Replace placeholder contact details in `app/page.tsx` with the preferred public contact details.
+2. Add verified LinkedIn and GitHub profile URLs if desired.
+3. Confirm professional title and employment history before adding employer names or dates.
+4. Review the anonymized case studies for confidentiality and accuracy.
+5. Add measurable outcomes only when they can be substantiated.
 
-## Learn More
+## Project structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```text
+piyush-workspace/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── public/
+│   └── piyush-shukla-professional-portfolio.pdf
+├── package.json
+└── package-lock.json
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Version 1.5.0
 
-### Code Splitting
+- Removed client-specific project entries and identifying company names.
+- Rebuilt the project register around the 12 workstreams in the supplied professional work summary.
+- Added PANDITOFCODES as a secondary developer identity while retaining P / WORKSPACE as the portfolio brand.
+- Updated the portfolio PDF to match the anonymized positioning.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+## Version 1.6.0
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Added verified professional experience at Opticode Technologies Pvt. Ltd. (May 2024–Present).
+- Described the ERPNext initiative founding-member role, functional discovery, stakeholder coordination, developer task planning, infrastructure, deployments, unit testing, CI/CD and pull-request reviews.
+- Expanded the technical toolkit with Redis and GitHub.
+- Kept customer/client identities confidential and retained only anonymized case studies from the supplied work summary.
+- Added PANDITOFCODES as the developer identity while retaining P / WORKSPACE as the portfolio brand.
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## v1.7.5 — Profile and resume experience
 
-### Advanced Configuration
+- Replaced the portfolio PDF hero action with an interactive “Summarise my journey” modal. The modal types out a curated professional summary and includes a resume download action.
+- Added a separate “Download Resume” action, backed by `public/piyush-shukla-resume.pdf`.
+- Added the supplied professional portrait at `public/profile-photo.webp`, displayed in the hero section with a responsive crop.
+- Removed the portfolio PDF from the primary public resources.
+- Kept client/customer identities confidential in the summary and resume.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Profile photo
 
-### Deployment
+The selected portrait is stored at `public/profile-photo.webp`. The page uses a responsive crop to fit the existing dark workspace design.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### `npm run build` fails to minify
+## Version 1.7.5
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Added the supplied professional portrait to the hero section as `public/profile-photo.webp`.
+- Updated the photo asset reference and documented the final asset path.
+- Kept the typed journey modal and downloadable resume as the primary profile actions.
+\n\n## v1.7.5\n- Moved the portrait out of the hero so the headline, tagline and actions have more room.\n- Added the portrait to the About Me / Profile section beside the professional story.\n- Kept the hero visual as an abstract engineering motif.\n
+
+### v1.7.5
+- Replaced the hero orbit monogram with the ` <PANDIT/OF/CODES> ` developer wordmark, styled to fit the central badge.
