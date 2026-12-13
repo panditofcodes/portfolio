@@ -1467,7 +1467,7 @@ export default function Home() {
               <div className="contact-actions">
                 <a
                   className="button-primary"
-                  href="mailto:piyushshukla@outlook.com"
+                  href="mailto:piyushshukla_@outlook.com"
                 >
                   Email Piyush
                   <ArrowUpRight size={16} />
@@ -1480,10 +1480,10 @@ export default function Home() {
 
                 <a
                   className="contact-link"
-                  href="mailto:piyushshukla@outlook.com"
+                  href="mailto:piyushshukla_@outlook.com"
                 >
                   <Mail size={15} />
-                  <span>piyushshukla@outlook.com</span>
+                  <span>piyushshukla_@outlook.com</span>
                 </a>
 
                 <a
